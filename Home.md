@@ -28,18 +28,18 @@ python3 PhaseMeter.py input.mp3 -o output_phase.mp4
 ```
 # ✨全部可用模式
 |---|---|---|
-|模式名称 |	脚本文件 |	说明|
-|spectrum3d|	Spectrum3DAudacious.py |	3D立体频谱|
-|spectrum2d|	Spectrum_2d.py |	二维频谱|
-loud	LoudMeter.py	响度表
-thrust	ThrustMeter.py	冲击力仪表
-vibration	VibrationMeter.py	振动仪表
-noisegate	NoiseGateMeter.py	噪声门仪表
-phase	PhaseMeter.py	立体声相位表(Vectorscope/Goniometer)
-timeline	TimelineRoll.py	时间轴滚动
-pitch	PitchMeter1.py	音高检测仪表
-lyrics	LyricsDisplayAI.py	AI歌词显示
-progress	ProgressBar.py	播放进度条
-speaker	SpeakerMeter.py	扬声器振膜物理模拟
-wmp	WMPVisualizer.py	WMP粒子特效
-vu	VU_Meter.py	VU电平表
+| 模式名称 |	脚本文件 |	说明 |
+| spectrum3d |	Spectrum3DAudacious.py |	3D立体频谱 |
+| spectrum2d |	Spectrum_2d.py |	二维频谱 |
+| loud |	LoudMeter.py |	响度表 |
+| thrust | 	ThrustMeter.py |	冲击力仪表 |
+| vibration |	VibrationMeter.py |	振动仪表 |
+| noisegate |	NoiseGateMeter.py |	噪声门仪表 |
+| phase |	PhaseMeter.py |	立体声相位表(Vectorscope/Goniometer) |
+| timeline |	TimelineRoll.py |	时间轴滚动 |
+| pitch |	PitchMeter1.py |	音高检测仪表 |
+| lyrics |	LyricsDisplayAI.py |	AI歌词显示 |
+| progress |	ProgressBar.py |	播放进度条 |
+| speaker |	SpeakerMeter.py |	扬声器振膜物理模拟 |
+| wmp |	WMPVisualizer.py |	WMP粒子特效 |
+| vu |	VU_Meter.py |	VU电平表 |
