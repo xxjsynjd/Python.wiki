@@ -1,0 +1,45 @@
+Welcome to the Python wiki!
+# Python 音频可视化工具集
+
+一套基于Python+FFmpeg，将音频渲染为可视化视频的脚本集合，支持多种音频仪表与频谱效果，兼容 Termux / Linux。
+
+## 📋环境依赖
+- Python 3.10+
+- ffmpeg、ffprobe
+- python库：`numpy`、`pillow`
+> 部分模式额外需要 opencv‑python
+
+### Termux安装依赖
+```bash
+pkg install ffmpeg python
+pip install numpy pillow
+```
+# 🚀快速开始
+```bash
+# 克隆仓库
+git clone https://github.com/xxjsynjd/Python.git
+cd Python
+
+# GenerateAll 一键渲染全部可用模式
+python3 GenerateAll.py input.mp3 --modes all
+
+# 单独运行相位表 PhaseMeter
+python3 PhaseMeter.py input.mp3 -o output_phase.mp4
+```
+# ✨全部可用模式
+|---|---|---|
+|模式名称 |	脚本文件 |	说明|
+|spectrum3d|	Spectrum3DAudacious.py |	3D立体频谱|
+|spectrum2d|	Spectrum_2d.py |	二维频谱|
+loud	LoudMeter.py	响度表
+thrust	ThrustMeter.py	冲击力仪表
+vibration	VibrationMeter.py	振动仪表
+noisegate	NoiseGateMeter.py	噪声门仪表
+phase	PhaseMeter.py	立体声相位表(Vectorscope/Goniometer)
+timeline	TimelineRoll.py	时间轴滚动
+pitch	PitchMeter1.py	音高检测仪表
+lyrics	LyricsDisplayAI.py	AI歌词显示
+progress	ProgressBar.py	播放进度条
+speaker	SpeakerMeter.py	扬声器振膜物理模拟
+wmp	WMPVisualizer.py	WMP粒子特效
+vu	VU_Meter.py	VU电平表
