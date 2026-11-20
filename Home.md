@@ -53,3 +53,10 @@ python3 PhaseMeter.py input.mp3 -o output_phase.mp4
 - [各个可视化模式详细参数](支持的可视化模式列表)
 - [PhaseMeter相位表详解](PhaseMeter‑相位表详解)
 - [常见问题FAQ](常见问题FAQ)
+
+GenerateAll参数参考
+```bash
+python3 GenerateAll.py --help
+```
+-  **--modes all** 渲染全部可用模式
+-  **--modes phase,vu,speaker** 指定部分模式，逗号分隔不要空格
