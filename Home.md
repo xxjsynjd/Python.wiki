@@ -27,7 +27,7 @@ python3 GenerateAll.py input.mp3 --modes all
 python3 PhaseMeter.py input.mp3 -o output_phase.mp4
 ```
 # ✨全部可用模式
-|---|---|---|
+| --- | --- | --- |
 | 模式名称 |	脚本文件 |	说明 |
 | spectrum3d |	Spectrum3DAudacious.py |	3D立体频谱 |
 | spectrum2d |	Spectrum_2d.py |	二维频谱 |
