@@ -43,3 +43,13 @@ python3 PhaseMeter.py input.mp3 -o output_phase.mp4
 | speaker |	SpeakerMeter.py |	扬声器振膜物理模拟 |
 | wmp |	WMPVisualizer.py |	WMP粒子特效 |
 | vu |	VU_Meter.py |	VU电平表 |
+
+## 补充文档提示
+> ⚠️历史占位说明：
+> - 旧配置中的 `physics`(SpeakerPhysics)：功能等价于 `speaker`（SpeakerMeter.py扬声器振膜模拟），已移除占位条目。
+> - `waterfall`、`waterfall3d`：暂无对应实现脚本，目前仓库没有2D/3D瀑布频谱效果。
+
+## 相关页面
+- [各个可视化模式详细参数](支持的可视化模式列表)
+- [PhaseMeter相位表详解](PhaseMeter‑相位表详解)
+- [常见问题FAQ](常见问题FAQ)
