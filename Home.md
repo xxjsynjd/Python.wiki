@@ -50,6 +50,7 @@ python3 PhaseMeter.py input.mp3 -o output_phase.mp4
 > - `waterfall`、`waterfall3d`：暂无对应实现脚本，目前仓库没有2D/3D瀑布频谱效果。
 
 ## 相关页面
+- [使用定位与公告](使用定位与公告)
 - [各个可视化模式详细参数](支持的可视化模式列表)
 - [PhaseMeter相位表详解](PhaseMeter‑相位表详解)
 - [常见问题FAQ](常见问题FAQ)
