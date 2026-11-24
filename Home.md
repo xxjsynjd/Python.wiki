@@ -36,11 +36,14 @@ python3 PhaseMeter.py input.mp3 -o output_phase.mp4
 | vibration |	VibrationMeter.py |	振动仪表 |
 | noisegate |	NoiseGateMeter.py |	噪声门仪表 |
 | phase |	PhaseMeter.py |	立体声相位表(Vectorscope/Goniometer) |
+| scope |	Oscilloscope.py |	时域波形示波器(峰谷标记/余晖拖尾) |
 | timeline |	TimelineRoll.py |	时间轴滚动 |
-| pitch |	PitchMeter1.py |	音高检测仪表 |
+| pitch |	PitchMeter.py |	音高检测仪表 |
 | lyrics |	LyricsDisplayAI.py |	AI歌词显示 |
 | progress |	ProgressBar.py |	播放进度条 |
 | speaker |	SpeakerMeter.py |	扬声器振膜物理模拟 |
+| status |	StatusBarOverlay.py |	状态栏插件(混音版) |
+| TitleLineBar |	TitleLineBar.py |	播放器标题栏(含版本号) |
 | wmp |	WMPVisualizer.py |	WMP粒子特效 |
 | vu |	VU_Meter.py |	VU电平表 |
 
