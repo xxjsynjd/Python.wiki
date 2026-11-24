@@ -52,7 +52,7 @@ python3 PhaseMeter.py input.mp3 -o output_phase.mp4
 ## 相关页面
 - [使用定位与公告](使用定位与公告)
 - [各个可视化模式详细参数](支持的可视化模式列表)
-- [PhaseMeter相位表详解](PhaseMeter‑相位表详解)
+- [PhaseMeter相位表详解](PhaseMeter相位表工具)
 - [常见问题FAQ](常见问题FAQ)
 
 GenerateAll参数参考
